@@ -1,5 +1,5 @@
 import React from 'react'
-import logo from '../../assets/main.photo/Logo.png'
+import logo from '../../assets/Logo.png'
 import './header.scss'
 
 export default function Header() {

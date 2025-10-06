@@ -1,0 +1,154 @@
+/* Footer.scss */
+
+.footer {
+  // Фон жана жалпы түстөр
+  background-color: #111418;
+  color: #c9d1d9; 
+  padding: 60px 0 20px; 
+  font-family: Arial, sans-serif;
+
+  &__container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+    
+    // Flexbox тартиби: AUTO | Компания | Соц. тармактар
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 40px; 
+  }
+
+  // --- 1. AUTO Блогу (Сол жакта, негизги мазмун) ---
+  &__left {
+    flex: 1; // Кеңири орун алат
+    min-width: 250px;
+    // Order касиети жок. HTML тартибинде биринчи турат.
+  }
+
+  &__logo {
+    display: flex;
+    align-items: center;
+    font-size: 24px;
+    font-weight: 500;
+    color: #fff;
+
+    .footer__icon {
+        margin-right: 10px;
+        font-size: 26px;
+        color: #fff; 
+    }
+    
+  }
+
+  &__text {
+    margin-top: 15px; 
+    font-size: 14px;
+    line-height: 1.6;
+    max-width: 300px;
+    color: #BABEC4; 
+  }
+
+  // --- 2. Компания Блогу (Ортодо) ---
+  .footer__middle{
+    margin-right: 450px;
+  }
+  &__middle {
+    width: auto; 
+    
+  }
+
+  &__links {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+
+    li {
+      margin-bottom: 12px; 
+
+      a {
+        color: #BABEC4;
+        text-decoration: none;
+        font-size: 14px;
+
+        &:hover {
+          color: #fff;
+        }
+      }
+    }
+  }
+  
+  // --- 3. Социалдык тармактар Блогу (Оң жакта) ---
+  &__right {
+    width: auto;
+    // Order касиети жок. HTML тартибинде үчүнчү турат.
+  }
+
+  // --- Жалпы Title стили ---
+  &__title {
+    font-size: 16px;
+    font-weight: 500;
+    margin-bottom: 20px; 
+    color: #F1F2F3;
+    white-space: nowrap; 
+  }
+
+  &__socials {
+    display: flex;
+    gap: 15px; 
+
+    a {
+      color: #BABEC4; 
+      font-size: 20px; 
+
+      &:hover {
+        color: #fff;
+      }
+    }
+  }
+
+  // --- Copyright Text ---
+  &__copy {
+    text-align: center;
+    font-size: 12px;
+    color: #888B91; 
+    padding-top: 20px;
+    // border-top: 1px solid #21262d; 
+    margin-top: 60px; 
+  }
+
+  // --- Адаптация (Responsiveness) ---
+  @media (max-width: 768px) {
+    &__container {
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      gap: 0; 
+    }
+    
+    &__left,
+    &__middle,
+    &__right {
+        min-width: unset;
+        margin-bottom: 30px;
+        width: 100%; 
+    }
+
+    &__text {
+      max-width: 100%;
+    }
+
+    &__links {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      li {
+        margin: 5px 0;
+      }
+    }
+
+    &__socials {
+      justify-content: center;
+    }
+  }
+}

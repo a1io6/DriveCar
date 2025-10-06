@@ -1,9 +1,9 @@
 import React from 'react'
 import './banner.scss'
-import photo from '../../assets/main.photo/la_telegram.svg'
-import photo1 from '../../assets/main.photo/ri_facebook-fill.svg' 
-import photo2 from '../../assets/main.photo/ri_instagram-line.svg' 
-import photo3 from '../../assets/main.photo/ri_twitter-line.svg' 
+import photo from '../../image/la_telegram.svg'
+import photo1 from '../../image/ri_facebook-fill.svg' 
+import photo2 from '../../image/ri_instagram-line.svg' 
+import photo3 from '../../image/ri_twitter-line.svg' 
 
 export default function Banner() {
   return (
