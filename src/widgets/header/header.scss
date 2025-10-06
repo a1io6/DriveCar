@@ -1,0 +1,51 @@
+.header {
+  background-color: black;
+}
+
+.section {  
+  margin: 0 auto;
+  max-width: 1440px; 
+  padding: 20px;   
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}
+
+.logo {
+//   display: flex;
+  align-items: center;
+  gap: 20px;
+}
+.nav ul{
+  display: flex;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  gap: 30px;
+  font-family: Montserrat;
+}
+.nav ul li a {
+  text-decoration: none;
+  color: azure;
+  font-weight: 500;
+  font-size: 20px;
+}
+.nav a:hover {
+    color: #006AFF;
+}
+.nav button {
+    padding: 5px 15px;
+    border-radius: 8px;
+    border: 1px solid azure;
+    background: none;
+    color: rgb(222, 233, 229);
+    cursor: pointer;
+    font-size: 20px;
+    transition: all 0.2s ease;
+    // margin-bottom: 5px;
+}
+
+.nav button:hover {
+    background-color: white;
+    color: black;
+}

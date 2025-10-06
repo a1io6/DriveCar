@@ -36,8 +36,9 @@
     .footer__icon {
         margin-right: 10px;
         font-size: 26px;
-        color: #f1f1f1; 
+        color: #fff; 
     }
+    
   }
 
   &__text {
@@ -45,7 +46,7 @@
     font-size: 14px;
     line-height: 1.6;
     max-width: 300px;
-    color: #8b949e; 
+    color: #BABEC4; 
   }
 
   // --- 2. Компания Блогу (Ортодо) ---
@@ -66,7 +67,7 @@
       margin-bottom: 12px; 
 
       a {
-        color: #8b949e;
+        color: #BABEC4;
         text-decoration: none;
         font-size: 14px;
 
@@ -88,7 +89,7 @@
     font-size: 16px;
     font-weight: 500;
     margin-bottom: 20px; 
-    color: #fff;
+    color: #F1F2F3;
     white-space: nowrap; 
   }
 
@@ -97,7 +98,7 @@
     gap: 15px; 
 
     a {
-      color: #8b949e; 
+      color: #BABEC4; 
       font-size: 20px; 
 
       &:hover {
@@ -110,10 +111,10 @@
   &__copy {
     text-align: center;
     font-size: 12px;
-    color: #586069; 
+    color: #888B91; 
     padding-top: 20px;
     // border-top: 1px solid #21262d; 
-    margin-top: 0px; 
+    margin-top: 60px; 
   }
 
   // --- Адаптация (Responsiveness) ---
