@@ -1,10 +1,13 @@
 import 'react'
-import './App.css'
+import './App.scss'
+import Header from './widgets/header/Header'
+import Banner from './widgets/banner/banner'
 
 function App() {
   return (
     <div>
-
+   <Header/>
+   <Banner/>
     </div>
   )
 }
