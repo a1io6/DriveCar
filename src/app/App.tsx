@@ -1,0 +1,14 @@
+import 'react'
+import './styles/App.scss'
+import { RouterProvider } from 'react-router-dom'
+import { myRouter } from './router/Router'
+
+function App() {
+  return (
+    <div>
+     <RouterProvider router={myRouter}/>
+    </div>
+  )
+}
+
+export default App
