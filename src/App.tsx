@@ -1,10 +1,11 @@
 import 'react'
-import './App.css'
+import './App.scss'
+import { Footer } from './widgets/footer/Footer'
 
 function App() {
   return (
     <div>
-
+   <Footer/>
     </div>
   )
 }
